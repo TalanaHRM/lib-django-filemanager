@@ -1,1 +1,2 @@
 recursive-include filemanager *
+include requirements.txt
